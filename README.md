@@ -1,3 +1,13 @@
+<p align="center">
+  <img src="banner.png" alt="Front-End Web Projects Banner" width="100%">
+</p>
+
+<h1 align="center">Front-End Web Projects 🚀</h1>
+
+<p align="center">
+  A collection of beginner-friendly front-end projects
+  inspired by Bro Code's YouTube tutorials.
+</p>
 # Front-End Web Projects 🚀
 
 A collection of beginner-friendly front-end development projects created for practice and learning, inspired by the tutorials from [Bro Code's YouTube channel](https://www.youtube.com/@BroCodez).
