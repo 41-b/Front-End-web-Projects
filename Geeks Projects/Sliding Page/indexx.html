@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sliding Page</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <div class="page" id="signUp">
+        <h2>Sign Up</h2>
+        <input type="email" placeholder="email" /><br />
+        <input type="password" placeholder="password" /><br />
+        <a href="#login" class="nextPage" id="loginLink">Login</a>
+        <button id="register">Register</button>
+      </div>
+      <div class="page" id="login">
+        <h2>Login</h2>
+        <input type="email" placeholder="email" /><br />
+        <input type="password" placeholder="password" /><br />
+        <a href="#signUp" class="nextPage" id="registerLink">Register</a>
+        <button id="loginBtn">Login</button>
+      </div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>

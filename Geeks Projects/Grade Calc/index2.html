@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Grade Calculator</title>
+    <link rel="stylesheet" href="style2.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>Student Grade Calculator</h1>
+      <label for="subNum">Enter Number of Subject: </label>
+      <input type="number" id="subNum" min="1" value="1" />
+      <button id="enter">Enter</button>
+      <form action="" id="form">
+        <!-- <label for="sub1">Subject 1: </label>
+      <input type="number" min="0" max="100" id="sub1" /><br />
+      <label for="sub2">Subject 2: </label>
+      <input type="number" min="0" max="100" id="sub2" /><br />
+      <label for="sub3">Subject 3: </label>
+      <input type="number" min="0" max="100" id="sub3" /><br /> -->
+      </form>
+      <button id="calculate" onclick="calculateGPA()">Calculate Grade</button
+      ><br />
+      <table id="table"></table>
+      <p id="result"></p>
+    </div>
+    <script src="script2.js"></script>
+  </body>
+</html>

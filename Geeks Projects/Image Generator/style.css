@@ -1,0 +1,50 @@
+* {
+  padding: 0;
+}
+body {
+  background-color: rgba(211, 211, 211, 0.388);
+}
+.container {
+  background-color: white;
+  padding: 2% 20%;
+  text-align: center;
+  border: 1px solid lightgray;
+  border-radius: 7px;
+  box-shadow:
+    3px 3px 3px 2px rgba(128, 128, 128, 0.237),
+    -3px -3px 3px 2px rgba(128, 128, 128, 0.155);
+}
+h2 {
+  color: green;
+}
+label {
+  font-weight: bold;
+}
+input {
+  padding: 2% 3%;
+  outline: none;
+  border: none;
+  background-color: rgba(240, 248, 255, 0.425);
+  font-size: 1rem;
+}
+button {
+  padding: 2%;
+  background-color: rgba(25, 185, 25, 0.804);
+  color: white;
+  border: none;
+  border-radius: 5px;
+  font-weight: bold;
+}
+button:hover {
+  background-color: rgba(25, 185, 25, 0.95);
+}
+button:active {
+  background-color: rgba(25, 185, 25, 0.7);
+}
+.img-box {
+  display: none;
+}
+img {
+  width: 300px;
+  height: 400px;
+}

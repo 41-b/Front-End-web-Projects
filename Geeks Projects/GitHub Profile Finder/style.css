@@ -1,0 +1,61 @@
+* {
+  margin: auto;
+}
+body {
+  text-align: center;
+}
+h1 {
+  color: green;
+  font-family: Arial, Helvetica, sans-serif;
+  margin-top: 130px;
+  font-size: 3rem;
+}
+form {
+  border: 2px solid rgb(7, 159, 7);
+  margin: 20px auto;
+  border-radius: 8px;
+
+  box-shadow: 2px 2px 2px 2px rgba(143, 139, 139, 0.279);
+  width: 70%;
+  background-color: rgba(239, 223, 202, 0.868);
+  justify-content: space-between;
+}
+#searchBar {
+  font-size: 1.2rem;
+  padding: 13px;
+  border: none;
+  background-color: rgba(240, 248, 255, 0.032);
+  margin-left: 0;
+  outline: none;
+  position: relative;
+  left: -4%;
+  width: 90%;
+}
+.searchIcon {
+  font-size: 2rem;
+  position: fixed;
+  right: 16%;
+  cursor: pointer;
+}
+.searchIcon:hover {
+  font-size: 1.94rem;
+}
+.searchIcon:active {
+  font-size: 1.8rem;
+}
+form:focus {
+  border: 2px solid rgb(12, 206, 12);
+}
+.profile {
+  background-color: rgba(117, 222, 254, 0.861);
+  width: fit-content;
+  border-radius: 20px;
+  margin: 30px auto;
+  padding: 10px;
+  display: none;
+}
+.searchIcon {
+  font-size: 2rem;
+  position: fixed;
+  right: 16%;
+}

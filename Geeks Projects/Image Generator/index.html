@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ai Image Generator</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>GeeksforGeeks</h1>
+      <h2>AI Image generator website using JavaScript</h2>
+      <form class="form">
+        <label for="text"
+          >Enter the text in the input bar below and get the AI generated image
+          related to your description.</label
+        ><br /><br />
+        <input
+          type="text"
+          name="text"
+          id="text"
+          placeholder="Enter some text"
+          required
+        />
+        <button type="submit" id="generate">Generate Image</button>
+      </form>
+      <p id="status" role="status" aria-live="polite"></p>
+      <div class="img-box"></div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
