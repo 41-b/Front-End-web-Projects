@@ -1,0 +1,67 @@
+* {
+  margin: 0;
+  font-family: sans-serif;
+}
+body {
+  background-color: rgba(211, 211, 211, 0.153);
+}
+header {
+  padding: 10px;
+  text-align: center;
+  background-color: white;
+  color: #0aa60a;
+  box-shadow: 2px 2px rgb(237, 235, 235);
+  margin-bottom: 20px;
+}
+.container {
+  background-color: white;
+  border: 1px solid rgba(128, 128, 128, 0.18);
+  border-radius: 10px;
+  box-shadow: 0px 4px 8px rgba(202, 210, 213, 0.596);
+
+  width: 50%;
+  margin: auto;
+  padding: 10px;
+}
+label {
+  font-weight: bold;
+}
+input,
+textarea,
+button,
+select {
+  width: 100%;
+}
+
+button,
+select {
+  padding: 10px;
+  border-radius: 5px;
+}
+select {
+  background-color: rgba(241, 240, 240, 0.525);
+  appearance: none;
+}
+button {
+  background-color: rgb(40, 159, 85);
+  color: white;
+  font-weight: bold;
+  border: none;
+  transition: backgound-color o.3s ease;
+}
+button:hover {
+  background-color: rgb(50, 180, 85, 0.9);
+}
+button:active {
+  background-color: rgb(50, 180, 85, 0.8);
+}
+textarea {
+  padding: 3px;
+  border: 2px solid crimson;
+  border-radius: 5px;
+  box-shadow: 2px 5px 5px 2px lightgray;
+  min-height: 200px;
+}
+textarea:focus {
+  outline: none;
+}

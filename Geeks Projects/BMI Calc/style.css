@@ -1,0 +1,57 @@
+body {
+  padding: 10% 15%;
+  font-family: sans-serif;
+}
+.container {
+  text-align: center;
+  width: fit-content;
+  padding: 10%;
+  box-shadow:
+    3px 3px 7px 7px rgba(211, 211, 211, 0.562),
+    -3px 3px 7px 7px rgba(211, 211, 211, 0.635);
+  border-radius: 15px;
+}
+h1 {
+  color: rgb(3, 138, 138);
+  text-align: center;
+  font-size: 2.4rem;
+  margin: 10%;
+}
+label {
+  font-size: 2rem;
+  font-weight: bold;
+}
+input {
+  width: 30%;
+  padding: 1.4%;
+  margin: 1.2% 0;
+  outline: none;
+  border-radius: 7px;
+  border: 2px solid rgba(190, 200, 204, 0.831);
+  text-align: center;
+  font-weight: bold;
+  font-size: 1.4rem;
+}
+button {
+  padding: 2.7%;
+  margin: 4%;
+  background-color: rgba(7, 151, 151, 0.895);
+  color: white;
+  border: none;
+  border-radius: 5px;
+  font-weight: bold;
+}
+button:hover {
+  background-color: rgba(7, 151, 151, 0.75);
+}
+button:active {
+  background-color: rgba(7, 151, 151, 0.6);
+}
+#result {
+  font-size: 3rem;
+  text-align: center;
+  color: rgb(4, 19, 96);
+  text-shadow:
+    2px 1px gray,
+    -2px 1px rgb(235, 241, 120);
+}

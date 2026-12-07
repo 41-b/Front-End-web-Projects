@@ -1,0 +1,54 @@
+* {
+  margin: 0;
+}
+
+nav {
+  background-color: rgb(115, 178, 237);
+  left: 45%;
+  width: auto;
+  top: -60px;
+  position: fixed;
+  display: block;
+  transition: top 0.3s;
+
+  /* background-color: #0074d9;
+  position: fixed;
+  left: 45%;
+  top: -60px;
+  width: auto;
+  display: block;
+  transition: top 0.3s;
+*/
+}
+
+a {
+  /* text-decoration: none;
+  color: white;
+  padding: 6%;
+  font-size: 1.2rem; */
+
+  float: left;
+  display: block;
+  color: #f2f2f2;
+  text-align: center;
+  padding: 12px;
+  text-decoration: none;
+  font-size: 15px;
+}
+a:hover {
+  text-decoration: underline;
+  color: wheat;
+
+  transition: 0.5s ease;
+}
+main {
+  padding: 2%;
+}
+h1 {
+  margin: 5%;
+  color: green;
+}
+p {
+  padding: 2%;
+  word-spacing: 2%;
+}

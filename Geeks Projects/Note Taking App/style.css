@@ -1,0 +1,82 @@
+* {
+  margin: 0;
+}
+body {
+  padding: 5%;
+}
+#container1 {
+  padding: 3%;
+  margin: auto;
+
+  background-color: rgba(0, 255, 255, 0.4);
+  height: 73vh;
+  width: 70vw;
+
+  border-radius: 2%;
+  box-shadow: 2px 2px 2px 3px rgba(181, 21, 21, 0.094);
+}
+#top {
+  margin-bottom: 4%;
+  color: rgb(133, 112, 112);
+  font-weight: bold;
+}
+#add {
+  color: white;
+  background-color: rgb(61, 60, 60);
+  margin-right: 7%;
+
+  padding: 1.4%;
+  border: none;
+  border-radius: 5px;
+}
+#add:hover {
+  background-color: rgb(61, 60, 60, 0.9);
+}
+#add:active {
+  background-color: rgb(61, 60, 60, 0.8);
+}
+#addSign {
+  color: white;
+}
+#appName {
+  color: rgb(116, 9, 9);
+  font-weight: bold;
+  font-size: 1.5rem;
+}
+#container2 {
+  width: 80%;
+  display: none;
+}
+#options {
+  background-color: rgba(6, 131, 162, 0.886);
+  padding: 1px;
+  border-radius: 8px 8px 0 0;
+  height: 6vh;
+}
+
+#save,
+#delete {
+  border: none;
+  background-color: rgba(2, 17, 21, 0);
+  font-size: 1.2rem;
+}
+#save:active,
+#delete:active {
+  opacity: 0.7;
+}
+#container3 {
+  background-color: rgb(142, 198, 215);
+  height: 8vh;
+}
+#note {
+  background-color: white;
+  width: 99%;
+  height: 48vh;
+  border: none;
+  border-radius: 0 0 8px 8px;
+  resize: none;
+}
+#note:focus {
+  border: 0;
+  outline: 0;
+}

@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tip Calculator</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <p id="header">TIP CALCULATOR</p>
+
+      <div class="container2">
+        <form action="">
+          <label for="bill">Bill Amount</label><br /><br />
+          <input
+            type="number"
+            name="bill"
+            id="bill"
+            placeholder="Amount to be paid"
+          /><br /><br />
+          <label for="feedBack">How was the service?</label><br /><br />
+          <select name="feedBack" id="feedBack">
+            <option selected disabled hidden>Select</option>
+            <option value="25">25% - Top Notch</option>
+            <option value="20">20% - Excellent</option>
+            <option value="15">15% - Good</option>
+            <option value="10">10% - Bad</option>
+            <option value="5">5% - Worst</option></select
+          ><br /><br />
+          <label for="persons">Total number of Persons</label><br /><br />
+          <input
+            type="number"
+            min="1"
+            id="persons"
+            placeholder="Number of people sharing the bill"
+          />
+        </form>
+        <br />
+        <button id="calculate" onclick="calculateTip()">Calculate</button>
+        <p id="result"></p>
+      </div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>

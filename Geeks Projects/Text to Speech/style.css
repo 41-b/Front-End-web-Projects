@@ -1,0 +1,55 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+body {
+  background: linear-gradient(90deg, rgb(46, 2, 72), rgb(170, 12, 131));
+  overflow: hidden;
+}
+.container {
+  /* width: 80%; */
+  margin: 2% auto;
+  color: white;
+  text-align: center;
+  font-family: sans-serif;
+}
+h1 {
+  font-size: 3rem;
+}
+h3 {
+  margin: 3%;
+  font-size: 1.5rem;
+}
+textarea {
+  background-color: rgba(85, 64, 104, 0.384);
+  width: 30%;
+  border: 1px solid white;
+  border-radius: 15px;
+  margin-bottom: 3%;
+  padding: 3%;
+  font-weight: bold;
+  color: white;
+}
+textarea:focus {
+  outline: none;
+  margin-top: 2px;
+  transition: all 0.5s;
+}
+button {
+  background: linear-gradient(90deg, rgb(193, 3, 3), rgb(255, 115, 0));
+  padding: 2%;
+  color: white;
+  width: 33%;
+  border: none;
+  border-radius: 15px;
+  font-weight: bold;
+  margin-bottom: 2%;
+  transition: all 0.2s;
+}
+button:hover {
+  padding: 1rem;
+}
+.error-para {
+  color: rgba(11, 254, 242, 0.626);
+  font-weight: bold;
+}

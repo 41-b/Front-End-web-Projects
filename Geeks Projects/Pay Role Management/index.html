@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pay Role Management System</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>Pay Role Management</h1>
+      <p>
+        Enter the bill amont and the cash given by the customer and know minimum
+        number of notes to return
+      </p>
+      <form action="">
+        <label for="bill">Enter the bill amount</label><br />
+        <input type="number" id="bill" min="1" />
+        <br /><br />
+        <label for="cash">Cash Given</label><br />
+        <input type="number" name="cash" id="cash" /><br /><br />
+      </form>
+      <button id="check" onclick="checkChange()">Check</button>
+      <table id="table">
+        <caption>
+          Return Change
+        </caption>
+        <tr>
+          <th>Notes</th>
+          <td id="2000">2000</td>
+          <td id="500">500</td>
+          <td id="100">100</td>
+          <td id="20">20</td>
+          <td id="10">10</td>
+          <td id="5">5</td>
+          <td id="1">1</td>
+        </tr>
+
+        <tr>
+          <th>No of Notes</th>
+          <td class="no-of-notes"></td>
+          <td class="no-of-notes"></td>
+          <td class="no-of-notes"></td>
+          <td class="no-of-notes"></td>
+          <td class="no-of-notes"></td>
+          <td class="no-of-notes"></td>
+          <td class="no-of-notes"></td>
+        </tr>
+      </table>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
